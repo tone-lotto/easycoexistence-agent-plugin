@@ -1,0 +1,19 @@
+{
+  "name": "easycoexistence",
+  "owner": {
+    "name": "easyCoexistence",
+    "email": "support@easycoexistence.com"
+  },
+  "metadata": {
+    "description": "The easyCoexistence plugin: a business's channels on their official APIs, from your agent."
+  },
+  "plugins": [
+    {
+      "name": "easycoexistence",
+      "source": "./",
+      "description": "Business numbers in Coexistence, Instagram, Facebook Pages, TikTok, YouTube, Google Business Profile, Telegram, Discord and more, through one MCP server with browser sign-in.",
+      "version": "1.0.0",
+      "homepage": "https://easycoexistence.com"
+    }
+  ]
+}

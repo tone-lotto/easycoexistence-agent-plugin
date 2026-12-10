@@ -1,0 +1,12 @@
+{
+  "id": "easycoexistence",
+  "name": "easyCoexistence",
+  "description": "Connects your agent to easyCoexistence, one MCP server for a business's channels on their official APIs: WhatsApp Business app numbers in Coexistence, Instagram, Facebook Pages, TikTok, YouTube, Google Business Profile, Telegram, Discord and more.",
+  "version": "1.0.0",
+  "categories": ["sales-marketing"],
+  "recommendedPrompts": [
+    "Is my business number healthy, and can it send messages right now?",
+    "Which comments on my latest Instagram post still need a reply?",
+    "Which of my connected channels need attention right now?"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "easycoexistence",
+  "version": "1.0.0",
+  "description": "Connects your agent to easyCoexistence, one MCP server for a business's channels on their official APIs: WhatsApp Business app numbers in Coexistence, Instagram, Facebook Pages, TikTok, YouTube, Google Business Profile, Telegram, Discord and more. Check connection health, answer messages and comments, send approved templates, publish and schedule posts, and set up automations.",
+  "author": {
+    "name": "easyCoexistence",
+    "url": "https://easycoexistence.com"
+  },
+  "homepage": "https://easycoexistence.com",
+  "repository": "https://github.com/tone-lotto/easycoexistence-agent-plugin",
+  "license": "MIT",
+  "keywords": [
+    "easycoexistence",
+    "mcp",
+    "business messaging",
+    "social media",
+    "whatsapp",
+    "instagram",
+    "facebook",
+    "tiktok",
+    "youtube",
+    "google business profile",
+    "telegram",
+    "discord",
+    "automations"
+  ],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "easycoexistence": { "trust": "untrusted" }
+      }
+    }
+  }
+}

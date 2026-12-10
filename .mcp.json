@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "easycoexistence": {
+      "type": "http",
+      "url": "https://easycoexistence.com/api/mcp"
+    }
+  }
+}
