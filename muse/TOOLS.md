@@ -1083,7 +1083,7 @@ Change a contact: fields {key: value or null to clear} (keys lower_case_digits_u
 
 ## Not submitted for Muse
 
-The server also has these tools for other assistants. We are not submitting them for Muse, and we will hide them from Muse's connection (identified by its OAuth client) before it goes live:
+The server also has these tools for other assistants. A Muse connection never lists them, and calling one returns an error: the server recognises Muse when it signs in (by its redirect address or client name) and marks its tokens.
 
 - `get_api_credentials`: returns an access token (Guidelines 4.4: no credentials in tool responses)
 - `get_social_credentials`: returns an access token (Guidelines 4.4)
