@@ -1,6 +1,6 @@
 # easyCoexistence MCP server: tool documentation for Muse review
 
-Generated 2026-12-10 from the server's own tool definitions and annotations, as tools/list serves them to a customer account with every available channel connected.
+Generated 2026-12-19 from the server's own tool definitions and annotations, as tools/list serves them to a customer account with every available channel connected.
 
 - **Endpoint:** `https://easycoexistence.com/api/mcp` (MCP over Streamable HTTP, stateless, JSON-RPC 2.0)
 - **Authentication:** OAuth 2.1 authorization code with PKCE (S256). Discovery: `/.well-known/oauth-authorization-server` and `/.well-known/oauth-protected-resource/api/mcp`. Dynamic client registration at `/api/oauth/register`. Scope: `mcp`.
@@ -60,7 +60,7 @@ Full health picture of one number: live Meta snapshot (quality, coexistence link
 
 **Class:** Sensitive write
 
-Send a free-form text message from the user's business number via the official API. Only works within a customer-service window: the recipient must have messaged this number in the last 24 hours (those replies are free). To start a conversation with someone who hasn't written, use send_template with an approved template instead.
+Send a free-form text message from the user's business number via the official API. Only works within a customer-service window: the recipient must have messaged this number in the last 24 hours (the first 1,000 replies a month per number are free; Meta charges from the 1,001st). To start a conversation with someone who hasn't written, use send_template with an approved template instead.
 
 **Side effects:** Consequential and not reversible from here: sends, publishes, deletes or overwrites something other people can see or that the network keeps.
 
@@ -131,7 +131,7 @@ Send an APPROVED template message. This is how you start a conversation with som
 
 **Class:** Sensitive write
 
-Remove a number from easyCoexistence (the dashboard's Remove, DELETE /api/v1/connections/:id): our access at Meta is revoked, monitoring stops, billing stops at the end of the cycle, and its automations stop. The number keeps working on the Cloud API until the business disconnects it in the WhatsApp Business app. Requires confirm=true, only after the user explicitly asks to remove that number.
+Remove a number from easyCoexistence (the dashboard's Remove, DELETE /api/v1/connections/:id): our access at Meta is revoked, monitoring stops and its automations stop; the confirmation step says what it changes on the bill. The number keeps working on the Cloud API until the business disconnects it in the WhatsApp Business app. Requires confirm=true, only after the user explicitly asks to remove that number.
 
 **Side effects:** Consequential: deletes, cancels, replaces or overwrites the user's easyCoexistence data. Running it twice with the same input has no extra effect.
 
@@ -349,7 +349,7 @@ Pause or resume a comment-to-DM rule (active), or delete it (delete=true, after 
 
 **Class:** Sensitive write
 
-Remove a channel from easyCoexistence (the dashboard's Remove this channel, DELETE /api/v1/channels/:id): access is revoked at the network, the token is forgotten, its scheduled posts are canceled, its automations stop and billing stops at the end of the cycle. Coming back means connecting it again. Requires confirm=true, only after the user explicitly asks to remove that channel.
+Remove a channel from easyCoexistence (the dashboard's Remove this channel, DELETE /api/v1/channels/:id): access is revoked at the network, the token is forgotten, its scheduled posts are canceled and its automations stop; the confirmation step says what it changes on the bill. Coming back means connecting it again. Requires confirm=true, only after the user explicitly asks to remove that channel.
 
 **Side effects:** Consequential: deletes, cancels, replaces or overwrites the user's easyCoexistence data. Running it twice with the same input has no extra effect.
 
@@ -1103,3 +1103,5 @@ The server also has these tools for other assistants. A Muse connection never li
 - `linkedin_api_request`: open-ended API passthrough (Policies)
 - `ads_api_get`: open-ended API passthrough (Policies)
 - `ads_api_request`: open-ended API passthrough (Policies)
+- `list_profiles`: new since the submission; hidden until this review ends, so the reviewed list stays the one submitted
+- `update_profile`: new since the submission; hidden until this review ends, so the reviewed list stays the one submitted
