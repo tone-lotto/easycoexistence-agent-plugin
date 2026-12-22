@@ -18,6 +18,9 @@ If the easyCoexistence tools are missing, or a call says sign-in is needed, ask 
 sign in:
 
 - Claude Code: run `/mcp`, pick `easycoexistence`, then Authenticate.
+- Gemini CLI: `/mcp auth easycoexistence`.
+- Google Antigravity: `/plugin` in the CLI, expand easycoexistence under Installed, then Sign in. In the
+  app, Plugins, then Installed, then Authenticate next to the server.
 - Hermes Agent: `hermes mcp add easycoexistence --url https://easycoexistence.com/api/mcp --auth oauth`,
   then a new session or `/reload mcp`. If the server is already listed, `hermes mcp login easycoexistence`.
 - OpenClaw: `openclaw mcp add easycoexistence --url https://easycoexistence.com/api/mcp --transport streamable-http --auth oauth`,

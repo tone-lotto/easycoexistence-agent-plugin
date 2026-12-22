@@ -14,8 +14,10 @@ This repository holds configuration and instructions only. It ships no code, no 
 | `.claude-plugin/`, `.mcp.json` | Claude Code |
 | `.cursor-plugin/plugin.json` | Cursor |
 | `openclaw.plugin.json` | OpenClaw and ClawHub (name, category, starter prompts) |
+| `gemini-extension.json` | Gemini CLI |
+| `.antigravity-plugin/plugin.json`, `mcp_config.json` | Google Antigravity (app and CLI) |
 | `skills/easycoexistence/SKILL.md` | The agent: how to use the tools, and the safety rules |
-| `assets/icon.png` | Catalog icon |
+| `assets/` | Catalog icons |
 
 ## Install
 
@@ -29,6 +31,22 @@ You need an easyCoexistence account. Sign-up and pricing are on [easycoexistence
 ```
 
 Then run `/mcp`, pick `easycoexistence` and choose Authenticate.
+
+### Gemini CLI
+
+```bash
+gemini extensions install https://github.com/tone-lotto/easycoexistence-agent-plugin
+```
+
+Then start `gemini`, run `/mcp auth easycoexistence` and approve the sign-in in your browser.
+
+### Google Antigravity
+
+```bash
+agy plugin install https://github.com/tone-lotto/easycoexistence-agent-plugin
+```
+
+In the CLI, run `/plugin`, expand easycoexistence under Installed and choose Sign in. In the app, open Plugins, then Installed, and choose Authenticate next to the server.
 
 ### Hermes Agent
 

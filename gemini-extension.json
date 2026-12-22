@@ -1,0 +1,11 @@
+{
+  "name": "easycoexistence",
+  "version": "1.0.0",
+  "description": "Answer messages, comments and reviews, publish posts and check connection health for your WhatsApp Business app numbers, Instagram, TikTok, YouTube and more.",
+  "mcpServers": {
+    "easycoexistence": {
+      "type": "http",
+      "url": "https://easycoexistence.com/api/mcp"
+    }
+  }
+}
