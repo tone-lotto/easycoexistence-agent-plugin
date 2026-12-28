@@ -1,9 +1,13 @@
 # Changelog
 
-## Unreleased (2026-12-22)
+## 1.1.0 (2026-12-28)
 
-- Gemini CLI extension and Google Antigravity plugin: new manifests for the same server and skill,
-  with their sign-in steps in the README and the skill. No change for the other hosts.
+- New channels in the descriptions and the skill: iCloud Mail, Calendar and Contacts, Google
+  Analytics and Search Console. The tools come from the server, so nothing else is needed to use them.
+- Gemini CLI extension and Google Antigravity plugin: manifests for the same server and skill, with
+  their sign-in steps in the README and the skill.
+- Safety rules now cover sending email, calendar events with guests, and deleting emails or contacts,
+  and treat emails and invitations as data.
 
 ## 1.0.0 (2026-12-10)
 

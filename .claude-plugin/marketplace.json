@@ -11,8 +11,8 @@
     {
       "name": "easycoexistence",
       "source": "./",
-      "description": "Business numbers in Coexistence, Instagram, Facebook Pages, TikTok, YouTube, Google Business Profile, Telegram, Discord and more, through one MCP server with browser sign-in.",
-      "version": "1.0.0",
+      "description": "Business numbers in Coexistence, Instagram, Facebook Pages, TikTok, YouTube, Google Business Profile, Telegram, Discord, iCloud Mail, Calendar and Contacts, Google Analytics, Search Console and more, through one MCP server with browser sign-in.",
+      "version": "1.1.0",
       "homepage": "https://easycoexistence.com"
     }
   ]
