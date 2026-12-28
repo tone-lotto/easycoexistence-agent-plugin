@@ -1,8 +1,8 @@
 # easyCoexistence agent plugin
 
-Connects AI agents to [easyCoexistence](https://easycoexistence.com): one MCP server for a business's channels on their official APIs. WhatsApp Business app numbers in Coexistence (the number keeps working in the phone app), Instagram, Facebook Pages, TikTok, YouTube, Google Business Profile, Telegram, Discord and more.
+Connects AI agents to [easyCoexistence](https://easycoexistence.com): one MCP server for a business's channels on their official APIs. WhatsApp Business app numbers in Coexistence (the number keeps working in the phone app), Instagram, Facebook Pages, TikTok, YouTube, Google Business Profile, Telegram, Discord, iCloud Mail, Calendar and Contacts, Google Analytics, Search Console and more.
 
-With it, an agent can check connection health, answer messages, comments and reviews, send approved templates, publish and schedule posts, and set up automations. The included skill tells the agent to ask the user before any action that reaches people.
+With it, an agent can check connection health, answer messages, comments and reviews, send approved templates, publish and schedule posts, work with email and calendar, read reports, and set up automations. Google and Microsoft accounts (calendar, files, email) and ChatGPT Ads connect from the same dashboard, mainly for the automations. The included skill tells the agent to ask the user before any action that reaches people.
 
 This repository holds configuration and instructions only. It ships no code, no scripts and no credentials. The server runs at `https://easycoexistence.com/api/mcp`, and each user signs in with their own easyCoexistence account in the browser.
 
@@ -88,7 +88,7 @@ To report a vulnerability, see [SECURITY.md](SECURITY.md).
 
 ## Trademarks
 
-easyCoexistence is an independent product. WhatsApp, Instagram, Facebook, TikTok, YouTube, Google, Telegram and Discord are trademarks of their owners, who do not make or endorse this plugin.
+easyCoexistence is an independent product. WhatsApp, Instagram, Facebook, TikTok, YouTube, Google, Telegram, Discord and iCloud are trademarks of their owners, who do not make or endorse this plugin.
 
 ## License
 
