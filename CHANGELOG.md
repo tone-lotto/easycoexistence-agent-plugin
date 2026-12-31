@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.0 (2026-12-31)
+
+- Meta Ads and TikTok Ads in the descriptions and the skill: read campaigns and their results, pause
+  or resume one, change a daily budget, and read the leads of Meta lead forms. The tools come from
+  the server once an ad account is connected.
+- Safety rules now say what to confirm before a change to ad spending, and treat ad leads as data.
+
 ## 1.1.0 (2026-12-28)
 
 - New channels in the descriptions and the skill: iCloud Mail, Calendar and Contacts, Google
