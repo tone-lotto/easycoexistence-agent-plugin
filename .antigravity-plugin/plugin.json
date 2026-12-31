@@ -2,8 +2,8 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "easycoexistence",
   "displayName": "easyCoexistence",
-  "version": "1.1.0",
-  "description": "Answer messages, comments and reviews, publish posts and check connection health for WhatsApp Business app numbers, Instagram, TikTok, YouTube, iCloud Mail and Calendar, Google Analytics and more.",
+  "version": "1.2.0",
+  "description": "Answer messages, comments and reviews, publish posts and check connection health for WhatsApp Business app numbers, Instagram, TikTok, YouTube, iCloud Mail and Calendar, Google Analytics, Meta Ads, TikTok Ads and more.",
   "logo": "assets/logo-padded.png",
   "suggestedPrompts": [
     "Is my business number healthy, and can it send messages right now?",
